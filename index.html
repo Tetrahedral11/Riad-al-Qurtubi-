@@ -21,7 +21,6 @@
 "address":{"@type":"PostalAddress","streetAddress":"30 Rue Assad Ibn al Farrat","addressLocality":"Tanger","postalCode":"90000","addressCountry":"MA"},
 "geo":{"@type":"GeoCoordinates","latitude":35.789289,"longitude":-5.817482},
 "numberOfRooms":8,"checkinTime":"15:00","checkoutTime":"12:00","petsAllowed":false,
-"availableLanguage":["ar","fr","en","es"],
 "amenityFeature":[{"@type":"LocationFeatureSpecification","name":"Free Wi-Fi","value":true},{"@type":"LocationFeatureSpecification","name":"24-hour front desk","value":true},{"@type":"LocationFeatureSpecification","name":"Terrace","value":true},{"@type":"LocationFeatureSpecification","name":"Air conditioning","value":true}],
 "sameAs":["https://www.booking.com/hotel/ma/riad-al-qurtubi.html"]}
 </script>
@@ -75,7 +74,7 @@ body.ar .badges li{font-size:14px;letter-spacing:0;text-transform:none}
 @media(max-width:760px){.hero{background:linear-gradient(0deg,rgb(18 16 14/.82),rgb(18 16 14/.2) 70%),url(images/terrace.jpg) center/cover #1c1b1a}.hero .wrap{min-height:78vh}}
 /* facts */
 .facts{border-bottom:1px solid var(--line)}
-.facts .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));padding-block:36px}
+.facts .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding-block:36px}
 .facts .wrap>div{padding-inline:20px;border-inline-start:1px solid var(--line)}.facts .wrap>div:first-child{border-inline-start:0;padding-inline-start:0}
 .facts b{display:block;font:400 clamp(26px,3vw,34px)/1.1 var(--serif);margin-bottom:6px}
 .facts b::after{content:"";display:block;width:16px;height:1px;background:var(--red);margin-top:12px}
@@ -153,7 +152,6 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
     <div><b>9/10</b><span data-t="f1">note des voyageurs sur Booking.com</span></div>
     <div><b>8</b><span data-t="f2">chambres avec salle de bain privée</span></div>
     <div><b>24h/24</b><span data-t="f3">réception</span></div>
-    <div><b>4</b><span data-t="f4">langues : arabe, français, anglais, espagnol</span></div>
   </div>
 </div>
 
@@ -212,7 +210,6 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
       <div class="row"><dt data-t="i2">Départ</dt><dd data-t="i2v">de 7h00 à 12h00</dd></div>
       <div class="row"><dt data-t="i3">Âge</dt><dd data-t="i3v">enfants à partir de 10 ans ; 18 ans minimum pour s'enregistrer</dd></div>
       <div class="row"><dt data-t="i4">Animaux</dt><dd data-t="i4v">non admis</dd></div>
-      <div class="row"><dt data-t="i5">Langues</dt><dd data-t="i5v">arabe, français, anglais, espagnol</dd></div>
     </dl>
   </div>
 </section>
@@ -268,7 +265,7 @@ const T = {
 fr:{guide:"Guide du séjour",nav_house:"La maison",nav_rooms:"Chambres",nav_table:"Table",nav_info:"Infos",nav_where:"Accès",
 h1:"Une maison d'hôtes au cœur de Tanger",lead:"Huit chambres et une terrasse, avec une réception ouverte 24h/24.",
 book:"Réserver sur Booking.com",badge_rating:"Noté 9/10 par plus de 1 400 voyageurs",book2:"Voir les chambres et les prix",wa:"WhatsApp",
-f1:"note des voyageurs sur Booking.com",f2:"chambres avec salle de bain privée",f3:"réception",f4:"langues : arabe, français, anglais, espagnol",
+f1:"note des voyageurs sur Booking.com",f2:"chambres avec salle de bain privée",f3:"réception",
 house_h:"Le nom vient de Cordoue",house_p1:"« Al-Qurtubi » veut dire « celui de Cordoue » en arabe : un clin d'œil à l'Andalousie, juste de l'autre côté du détroit.",
 house_p2:"Le riad est une maison d'hôtes de huit chambres au cœur de Tanger. Vous y trouvez une terrasse pour souffler et le Wi-Fi gratuit dans toute la maison.",
 a1h:"Terrasse",a1p:"Mobilier extérieur, pour le thé ou le coucher du soleil.",a2h:"Arrivée tardive",a2p:"Arrivée possible toute la nuit : la réception est ouverte 24h/24.",
@@ -277,13 +274,13 @@ r1h:"Salle de bain privée",r1p:"Douche, sèche-cheveux et articles de toilette 
 r3h:"Coffre-fort",r3p:"Dans la chambre, avec armoire.",r4h:"Wi-Fi gratuit",r4p:"Partout dans le riad.",
 table_h:"Le petit-déjeuner",table_p1:"Un petit-déjeuner continental est servi chaque matin au riad, de 8h00 à 10h30.",
 info_h:"Bon à savoir",info_p:"Les détails à connaître avant de réserver.",i1:"Arrivée",i1v:"à partir de 15h00, toute la nuit",i2:"Départ",i2v:"de 7h00 à 12h00",
-i3:"Âge",i3v:"enfants à partir de 10 ans ; 18 ans minimum pour s'enregistrer",i4:"Animaux",i4v:"non admis",i5:"Langues",i5v:"arabe, français, anglais, espagnol",
+i3:"Âge",i3v:"enfants à partir de 10 ans ; 18 ans minimum pour s'enregistrer",i4:"Animaux",i4v:"non admis",
 where_h:"Où nous trouver",d1:"Aéroport Tanger Ibn Battouta",d2:"Plage municipale de Tanger",map:"Ouvrir dans Google Maps",dir:"Itinéraire",
 contact_h:"Nous contacter",mail_l:"E-mail",eyebrow:"Tanger · Maroc",todo_wa:"WhatsApp : numéro à ajouter",todo_tel:"Téléphone : à ajouter",todo_mail:"E-mail : à confirmer",call:"Appeler",write:"Écrire"},
 en:{guide:"Guest guide",nav_house:"The house",nav_rooms:"Rooms",nav_table:"Food",nav_info:"Good to know",nav_where:"Getting here",
 h1:"A guest house in the heart of Tangier",lead:"Eight rooms and a terrace, with a front desk open 24 hours.",
 book:"Book on Booking.com",badge_rating:"Rated 9/10 by more than 1,400 guests",book2:"See rooms and prices",wa:"WhatsApp",
-f1:"guest rating on Booking.com",f2:"rooms, each with a private bathroom",f3:"front desk",f4:"languages: Arabic, French, English, Spanish",
+f1:"guest rating on Booking.com",f2:"rooms, each with a private bathroom",f3:"front desk",
 house_h:"The name comes from Córdoba",house_p1:"“Al-Qurtubi” means “the one from Córdoba” in Arabic, a nod to Andalusia, just across the Strait.",
 house_p2:"The riad is an eight-room guest house in the heart of Tangier, with a terrace to unwind on and free Wi-Fi throughout.",
 a1h:"Terrace",a1p:"Outdoor seating for tea or the sunset.",a2h:"Late arrivals",a2p:"You can arrive at any hour of the night: the front desk is open 24 hours.",
@@ -292,13 +289,13 @@ r1h:"Private bathroom",r1p:"Shower, hairdryer and free toiletries.",r2h:"Air con
 r3h:"In-room safe",r3p:"With a wardrobe.",r4h:"Free Wi-Fi",r4p:"Everywhere in the riad.",
 table_h:"Breakfast",table_p1:"A continental breakfast is served every morning at the riad, from 8:00 to 10:30 am.",
 info_h:"Good to know",info_p:"The details to check before you book.",i1:"Check-in",i1v:"from 3:00 pm, all night",i2:"Check-out",i2v:"7:00 am to 12:00 noon",
-i3:"Age",i3v:"children aged 10 and over; 18+ to check in",i4:"Pets",i4v:"not allowed",i5:"Languages",i5v:"Arabic, French, English, Spanish",
+i3:"Age",i3v:"children aged 10 and over; 18+ to check in",i4:"Pets",i4v:"not allowed",
 where_h:"Getting here",d1:"Tangier Ibn Battouta Airport",d2:"Tangier municipal beach",map:"Open in Google Maps",dir:"Directions",
 contact_h:"Contact us",mail_l:"Email",eyebrow:"Tangier · Morocco",todo_wa:"WhatsApp: number to add",todo_tel:"Phone: to add",todo_mail:"Email: to confirm",call:"Call",write:"Email"},
 ar:{guide:"دليل الإقامة",nav_house:"الدار",nav_rooms:"الغرف",nav_table:"المائدة",nav_info:"معلومات",nav_where:"الوصول",
 h1:"دار ضيافة في قلب طنجة",lead:"ثماني غرف وتراس، واستقبال مفتوح 24/24.",
 book:"احجز عبر Booking.com",badge_rating:"تقييم 9/10 من أكثر من 1400 نزيل",book2:"شاهد الغرف والأسعار",wa:"واتساب",
-f1:"تقييم النزلاء على Booking.com",f2:"غرف بحمّام خاص",f3:"استقبال",f4:"لغات: العربية، الفرنسية، الإنجليزية، الإسبانية",
+f1:"تقييم النزلاء على Booking.com",f2:"غرف بحمّام خاص",f3:"استقبال",
 house_h:"الاسم من قرطبة",house_p1:"«القرطبي» تعني «المنسوب إلى قرطبة»، تحيّةً للأندلس على الضفة الأخرى من المضيق.",
 house_p2:"الرياض دار ضيافة من ثماني غرف في قلب طنجة، فيه تراس للاسترخاء وإنترنت مجاني في كل الدار.",
 a1h:"التراس",a1p:"جلسات في الهواء الطلق لكأس شاي أو لغروب الشمس.",a2h:"وصول متأخر",a2p:"يمكن الوصول في أي ساعة من الليل: الاستقبال مفتوح 24/24.",
@@ -307,7 +304,7 @@ r1h:"حمّام خاص",r1p:"دُش، مجفف شعر، ومستلزمات اس�
 r3h:"خزنة",r3p:"داخل الغرفة، مع خزانة ملابس.",r4h:"إنترنت مجاني",r4p:"في كل أرجاء الرياض.",
 table_h:"الفطور",table_p1:"يُقدَّم فطور قاري كل صباح في الرياض، من 8:00 إلى 10:30.",
 info_h:"معلومات مفيدة",info_p:"تفاصيل يجب معرفتها قبل الحجز.",i1:"الوصول",i1v:"ابتداءً من 15:00، طوال الليل",i2:"المغادرة",i2v:"من 7:00 حتى 12:00",
-i3:"السن",i3v:"الأطفال من 10 سنوات فما فوق؛ 18 سنة على الأقل لتسجيل الدخول",i4:"الحيوانات",i4v:"غير مسموح بها",i5:"اللغات",i5v:"العربية، الفرنسية، الإنجليزية، الإسبانية",
+i3:"السن",i3v:"الأطفال من 10 سنوات فما فوق؛ 18 سنة على الأقل لتسجيل الدخول",i4:"الحيوانات",i4v:"غير مسموح بها",
 where_h:"كيف تصلون إلينا",d1:"مطار طنجة ابن بطوطة",d2:"الشاطئ البلدي لطنجة",map:"افتح في خرائط Google",dir:"الاتجاهات",
 contact_h:"اتصلوا بنا",mail_l:"البريد الإلكتروني",eyebrow:"طنجة · المغرب",todo_wa:"واتساب: الرقم سيُضاف",todo_tel:"الهاتف: سيُضاف",todo_mail:"البريد: للتأكيد",call:"اتصال",write:"راسلونا"}
 };
